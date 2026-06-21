@@ -1,0 +1,864 @@
+/* =============================================================
+   COPA TABUADA CEIB 2026 - ESTILOS PRINCIPAIS
+   ============================================================= */
+
+/* ========== VARIÁVEIS ========== */
+:root {
+    --bg-primary: #0a0f1e;
+    --bg-card: #141b2d;
+    --bg-card-hover: #1a2340;
+    --text-primary: #e8edf5;
+    --text-secondary: #8a9bb5;
+    --text-highlight: #ffd966;
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --glass-shadow: rgba(0, 0, 0, 0.4);
+    --text-success: #2ecc71;
+    --text-danger: #e74c3c;
+    --border-radius: 16px;
+    --transition: 0.3s ease;
+}
+
+/* ========== TEMA CLARO ========== */
+body.light-mode {
+    --bg-primary: #f0f2f5;
+    --bg-card: #ffffff;
+    --bg-card-hover: #f8f9fa;
+    --text-primary: #1a2332;
+    --text-secondary: #5a6b85;
+    --text-highlight: #b7950b;
+    --glass-border: rgba(0, 0, 0, 0.08);
+    --glass-shadow: rgba(0, 0, 0, 0.05);
+}
+
+/* ========== RESET ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    min-height: 100vh;
+    transition: background var(--transition), color var(--transition);
+}
+
+/* ========== CONTAINER ========== */
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+/* ========== CARD ========== */
+.card {
+    background: var(--bg-card);
+    border-radius: var(--border-radius);
+    padding: 24px;
+    margin-bottom: 20px;
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 4px 24px var(--glass-shadow);
+    transition: background var(--transition), border var(--transition);
+}
+
+/* ========== HEADER ========== */
+.header-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.header-title h1 {
+    font-size: 24px;
+    background: linear-gradient(135deg, #ffd966, #f39c12);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.modalidade-badge {
+    font-size: 14px;
+    -webkit-text-fill-color: var(--text-secondary);
+    background: var(--bg-primary);
+    padding: 4px 12px;
+    border-radius: 20px;
+    border: 1px solid var(--glass-border);
+}
+
+.link-classificatoria {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color var(--transition);
+}
+
+.link-classificatoria:hover {
+    color: var(--text-highlight);
+}
+
+/* ========== BOTÕES ========== */
+button {
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 14px;
+    padding: 10px 20px;
+    border-radius: 12px;
+    border: none;
+    transition: all var(--transition);
+    font-weight: 600;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #2d7dff, #1a5bbf);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(45, 125, 255, 0.3);
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #27ae60, #1e8449);
+    color: #fff;
+}
+
+.btn-success:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(39, 174, 96, 0.3);
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    color: #fff;
+}
+
+.btn-danger:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(231, 76, 60, 0.3);
+}
+
+.btn-warning {
+    background: linear-gradient(135deg, #f39c12, #d68910);
+    color: #fff;
+}
+
+.btn-warning:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(243, 156, 18, 0.3);
+}
+
+.btn-secondary {
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    border: 1px solid var(--glass-border);
+}
+
+.btn-secondary:hover {
+    background: var(--bg-card-hover);
+}
+
+.btn-small {
+    padding: 6px 14px;
+    font-size: 12px;
+}
+
+/* ========== STATUS BOX ========== */
+.status-box {
+    background: var(--bg-primary);
+    border-radius: 12px;
+    padding: 16px;
+    border: 1px solid var(--glass-border);
+    transition: background var(--transition), border var(--transition);
+}
+
+/* ========== TIMER ========== */
+.timer-display {
+    font-size: 32px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    color: var(--text-highlight);
+    letter-spacing: 2px;
+}
+
+/* ========== FASE INFO ========== */
+.fase-info {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-left: 8px;
+}
+
+/* ========== ONLINE BADGE ========== */
+.online-badge {
+    background: #27ae60;
+    color: #fff;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.online-badge::before {
+    content: '';
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #fff;
+    border-radius: 50%;
+    animation: pulse-dot 1.5s infinite;
+}
+
+@keyframes pulse-dot {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+}
+
+/* ========== TOAST ========== */
+.toast {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--bg-card);
+    color: var(--text-primary);
+    padding: 12px 24px;
+    border-radius: 12px;
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 8px 32px var(--glass-shadow);
+    z-index: 99999;
+    font-size: 14px;
+    max-width: 90%;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    pointer-events: none;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+    pointer-events: auto;
+}
+
+.toast.hidden {
+    opacity: 0;
+    transform: translateX(-50%) translateY(20px);
+}
+
+/* ========== THEME TOGGLE ========== */
+.theme-toggle {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    background: var(--bg-card);
+    border: 1px solid var(--glass-border);
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    transition: all var(--transition);
+    box-shadow: 0 4px 16px var(--glass-shadow);
+}
+
+.theme-toggle:hover {
+    transform: scale(1.05);
+}
+
+/* ========== MODAIS ========== */
+.modal-turma {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+    padding: 20px;
+}
+
+.modal-turma > div {
+    background: var(--bg-card);
+    padding: 32px;
+    border-radius: var(--border-radius);
+    max-width: 400px;
+    width: 100%;
+    border: 1px solid var(--glass-border);
+    text-align: center;
+}
+
+.modal-turma select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    border: 1px solid var(--glass-border);
+    font-size: 16px;
+    margin: 16px 0;
+}
+
+.modal-turma button {
+    margin: 0 8px;
+}
+
+.modal-atualizacao {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100000;
+    padding: 20px;
+}
+
+.modal-atualizacao .modal-content {
+    background: var(--bg-card);
+    padding: 32px;
+    border-radius: var(--border-radius);
+    max-width: 500px;
+    width: 100%;
+    border: 1px solid var(--glass-border);
+    text-align: center;
+}
+
+/* ========== RANKING TABLE ========== */
+.ranking-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.ranking-table thead {
+    background: var(--bg-primary);
+    border-bottom: 2px solid var(--glass-border);
+}
+
+.ranking-table th {
+    padding: 12px 8px;
+    text-align: left;
+    font-weight: 600;
+    color: var(--text-secondary);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.ranking-table td {
+    padding: 10px 8px;
+    border-bottom: 1px solid var(--glass-border);
+    vertical-align: middle;
+}
+
+.ranking-table tbody tr {
+    transition: background var(--transition);
+}
+
+.ranking-table tbody tr:hover {
+    background: var(--bg-card-hover);
+}
+
+.ranking-table .destaque-aluno {
+    background: rgba(243, 156, 18, 0.15);
+    border-left: 3px solid #f39c12;
+}
+
+/* ========== RANKING POSIÇÃO ========== */
+.posicao-subiu {
+    color: #2ecc71;
+}
+.posicao-subiu::before {
+    content: '▲ ';
+}
+
+.posicao-desceu {
+    color: #e74c3c;
+}
+.posicao-desceu::before {
+    content: '▼ ';
+}
+
+/* ========== BÔNUS ========== */
+.bonus-positivo {
+    color: #2ecc71;
+    font-weight: 600;
+}
+
+.bonus-negativo {
+    color: #e74c3c;
+    font-weight: 600;
+}
+
+.bonus-zero {
+    color: var(--text-secondary);
+}
+
+.classificado-sim {
+    color: #2ecc71;
+    font-weight: 600;
+}
+
+.classificado-nao {
+    color: #e74c3c;
+}
+
+/* ========== OPÇÕES (JOGO) ========== */
+.opcoes-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.opcao {
+    padding: 20px;
+    font-size: 24px;
+    font-weight: 700;
+    background: var(--bg-card);
+    border: 2px solid var(--glass-border);
+    border-radius: 12px;
+    color: var(--text-primary);
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.opcao:hover {
+    border-color: #f39c12;
+    transform: scale(1.02);
+}
+
+.opcao:active {
+    transform: scale(0.95);
+}
+
+.opcao:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* ========== BARRA DE TEMPO ========== */
+.barra-tempo {
+    width: 100%;
+    height: 6px;
+    background: var(--bg-primary);
+    border-radius: 4px;
+    overflow: hidden;
+    margin: 12px 0;
+}
+
+.progresso-tempo {
+    height: 100%;
+    background: linear-gradient(90deg, #f39c12, #e74c3c);
+    border-radius: 4px;
+    transition: width 0.1s linear;
+    width: 100%;
+}
+
+/* ========== TOP INFO (JOGO) ========== */
+.top-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.pontuacao-atual {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.indicador-posicao {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-highlight);
+    transition: transform 0.3s ease;
+}
+
+.indicador-posicao.atualizado {
+    animation: pulse-posicao 0.5s ease;
+}
+
+@keyframes pulse-posicao {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.3); }
+    100% { transform: scale(1); }
+}
+
+/* ========== MODAL RESULTADOS ========== */
+.modal-resultados {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: var(--bg-card);
+    border-radius: var(--border-radius);
+    padding: 32px;
+    max-width: 500px;
+    width: 90%;
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 16px 64px var(--glass-shadow);
+    z-index: 10001;
+    text-align: center;
+}
+
+.modal-classificado {
+    border-color: #2ecc71;
+}
+
+.modal-classificado h2 {
+    color: #2ecc71;
+}
+
+.modal-eliminado {
+    border-color: #e74c3c;
+}
+
+.modal-eliminado h2 {
+    color: #e74c3c;
+}
+
+.modal-resultados .fechar {
+    margin-top: 20px;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    border: 1px solid var(--glass-border);
+}
+
+.modal-resultados .jogar-novamente {
+    margin-top: 20px;
+    background: #f39c12;
+    color: #fff;
+    margin-left: 10px;
+}
+
+.modal-resultados .jogar-novamente:hover {
+    box-shadow: 0 4px 20px rgba(243, 156, 18, 0.4);
+}
+
+/* ========== SKEKETON (CARREGAMENTO) ========== */
+.skeleton {
+    background: linear-gradient(90deg, var(--bg-primary) 25%, var(--bg-card-hover) 50%, var(--bg-primary) 75%);
+    background-size: 200% 100%;
+    animation: skeleton-loading 1.5s infinite;
+    border-radius: 4px;
+}
+
+.skeleton-line {
+    height: 16px;
+    margin: 6px 0;
+}
+
+@keyframes skeleton-loading {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+/* ========== PÓDIO ========== */
+.podium {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.podium-card {
+    background: var(--bg-primary);
+    border-radius: 12px;
+    padding: 16px 24px;
+    text-align: center;
+    border: 1px solid var(--glass-border);
+    min-width: 120px;
+    transition: all var(--transition);
+}
+
+.podium-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px var(--glass-shadow);
+}
+
+.podium-1 {
+    border-color: #ffd700;
+    transform: scale(1.1);
+}
+
+.podium-1:hover {
+    transform: scale(1.12);
+}
+
+.podium-2 {
+    border-color: #c0c0c0;
+}
+
+.podium-3 {
+    border-color: #cd7f32;
+}
+
+.medalha {
+    font-size: 36px;
+}
+
+/* ========== CONFIG CARD ========== */
+.config-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 12px 16px;
+    background: var(--bg-primary);
+    border-radius: 10px;
+    border: 1px solid var(--glass-border);
+    margin-bottom: 8px;
+}
+
+.config-card.desativado {
+    opacity: 0.5;
+}
+
+.config-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.config-info .icone {
+    font-size: 24px;
+}
+
+.config-info .nome {
+    font-weight: 600;
+}
+
+.config-info .descricao {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.config-controles {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* ========== TOGGLE SWITCH ========== */
+.toggle-switch {
+    width: 48px;
+    height: 26px;
+    background: #555;
+    border-radius: 13px;
+    cursor: pointer;
+    position: relative;
+    transition: background 0.3s ease;
+    flex-shrink: 0;
+}
+
+.toggle-switch .slider {
+    width: 20px;
+    height: 20px;
+    background: #fff;
+    border-radius: 50%;
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    transition: transform 0.3s ease;
+}
+
+.toggle-switch.ativo {
+    background: #27ae60;
+}
+
+.toggle-switch.ativo .slider {
+    transform: translateX(22px);
+}
+
+/* ========== ALUNO ITEM ========== */
+.aluno-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--glass-border);
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.aluno-info {
+    flex: 1;
+}
+
+.aluno-actions {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+/* ========== SCROLL ========== */
+.scroll-list {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.scroll-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.scroll-list::-webkit-scrollbar-track {
+    background: var(--bg-primary);
+    border-radius: 4px;
+}
+
+.scroll-list::-webkit-scrollbar-thumb {
+    background: var(--glass-border);
+    border-radius: 4px;
+}
+
+/* ========== ANIMAÇÕES ========== */
+.animate-stagger {
+    animation: fade-slide-up 0.3s ease both;
+}
+
+@keyframes fade-slide-up {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========== RESPONSIVIDADE ========== */
+@media (max-width: 768px) {
+    .container {
+        padding: 8px;
+    }
+    
+    .card {
+        padding: 16px;
+    }
+    
+    .header-title h1 {
+        font-size: 18px;
+    }
+    
+    .opcoes-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+    
+    .opcao {
+        font-size: 20px;
+        padding: 16px;
+    }
+    
+    .top-info {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+    
+    .podium-card {
+        min-width: 80px;
+        padding: 12px 16px;
+    }
+    
+    .podium-1 {
+        transform: scale(1.05);
+    }
+    
+    .ranking-table {
+        font-size: 12px;
+    }
+    
+    .ranking-table th,
+    .ranking-table td {
+        padding: 6px 4px;
+    }
+    
+    .config-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .config-controles {
+        justify-content: flex-start;
+    }
+    
+    .modal-resultados {
+        padding: 24px;
+        width: 95%;
+    }
+}
+
+@media (max-width: 480px) {
+    .opcoes-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .opcao {
+        font-size: 18px;
+        padding: 12px;
+    }
+    
+    .timer-display {
+        font-size: 24px;
+    }
+    
+    .ranking-table {
+        font-size: 11px;
+    }
+    
+    .ranking-table th,
+    .ranking-table td {
+        padding: 4px 2px;
+    }
+    
+    .header-title {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* ========== SR-ONLY ========== */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+/* ========== HIDDEN ========== */
+.hidden {
+    display: none !important;
+}

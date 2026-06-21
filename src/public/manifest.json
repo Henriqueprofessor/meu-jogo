@@ -1,0 +1,22 @@
+{
+  "name": "Copa Tabuada CEIB 2026",
+  "short_name": "Copa Tabuada",
+  "description": "Jogo de tabuada competitivo com ranking ao vivo",
+  "start_url": "final.html",
+  "display": "standalone",
+  "background_color": "#0a0f1e",
+  "theme_color": "#0a0f1e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://ui-avatars.com/api/?name=CT&background=0a0f1e&color=ffd966&size=192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://ui-avatars.com/api/?name=CT&background=0a0f1e&color=ffd966&size=512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
